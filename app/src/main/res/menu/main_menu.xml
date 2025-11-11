@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- File: main_menu.xml -->
+<!-- Purpose: Main activity menu options -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search_advanced"
+        android:title="Advanced Search"
+        android:icon="@android:drawable/ic_menu_search"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_reset_database"
+        android:title="Reset Database"
+        android:icon="@android:drawable/ic_menu_revert"
+        app:showAsAction="never" />
+
+</menu>

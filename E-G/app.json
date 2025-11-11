@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "M-Hike Cross",
+    "slug": "m-hike-cross",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "M-Hike needs location access to record GPS coordinates for your hiking locations.",
+        "NSCameraUsageDescription": "M-Hike needs camera access to take photos of your hiking adventures.",
+        "NSPhotoLibraryUsageDescription": "M-Hike needs photo library access to attach photos to your hike records."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+# Node modules
+node_modules/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Build files
+build/
+.gradle/
+*.iml
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+
